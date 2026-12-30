@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 30" width="84" height="30" role="img" aria-label="/now">
+  <style>
+    .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="83" height="29" fill="#f3f1eb" stroke="#d9d5c8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="2.5" height="29" fill="#ee0115"/>
+  <text x="43.5" y="18.5" text-anchor="middle" class="mono" font-size="10.5" fill="#16150f">/now <tspan fill="#ee0115" font-weight="700">↗</tspan></text>
+</svg>

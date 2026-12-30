@@ -8,23 +8,7 @@
   </a>
 </p>
 
-<p align="center">
-  <code>
-    <a href="https://briangn.runs-on.dev">portfolio ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://kufuu.ca">kufuu.ca ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://briangn.runs-on.dev/os">brian・os ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://briangn.runs-on.dev/now">/now ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://briangn.runs-on.dev/lab/loki">lab/loki ↗</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:brian@kufuu.ca">brian@kufuu.ca ↗</a>
-  </code>
-</p>
-
-<br />
+<p align="center"><a href="https://briangn.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-portfolio-light.svg" /><img alt="portfolio" src="./assets/nav-portfolio-light.svg" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://kufuu.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-kufuu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-kufuu-light.svg" /><img alt="kufuu.ca" src="./assets/nav-kufuu-light.svg" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://briangn.runs-on.dev/os"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-os-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-os-light.svg" /><img alt="brian・os" src="./assets/nav-os-light.svg" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://briangn.runs-on.dev/now"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-now-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-now-light.svg" /><img alt="/now" src="./assets/nav-now-light.svg" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://briangn.runs-on.dev/lab/loki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-loki-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-loki-light.svg" /><img alt="lab/loki" src="./assets/nav-loki-light.svg" height="30" /></picture></a>&nbsp;&nbsp;<a href="mailto:brian@kufuu.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.svg" /><img alt="brian@kufuu.ca" src="./assets/nav-email-light.svg" height="30" /></picture></a></p>
 
 <p align="center">
   <a href="https://kufuu.ca">

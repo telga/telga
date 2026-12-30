@@ -494,6 +494,18 @@ def build_footer(t: dict[str, str], mode: str) -> str:
 </svg>'''
 
 
+def build_nav_chip(t: dict[str, str], label: str, width: int) -> str:
+    h = 30
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" width="{width}" height="{h}" role="img" aria-label="{label}">
+  <style>
+    .mono {{ font-family: {MONO}; }}
+  </style>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{h - 1}" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="2.5" height="{h - 1}" fill="{t['accent']}"/>
+  <text x="{width / 2 + 1.5:.1f}" y="18.5" text-anchor="middle" class="mono" font-size="10.5" fill="{t['fg']}">{label} <tspan fill="{t['accent']}" font-weight="700">↗</tspan></text>
+</svg>'''
+
+
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     generated = []
@@ -547,6 +559,12 @@ def main() -> None:
             ),
             f"ledger-{mode}.svg": build_ledger(theme, mode),
             f"footer-{mode}.svg": build_footer(theme, mode),
+            f"nav-portfolio-{mode}.svg": build_nav_chip(theme, "portfolio", 114),
+            f"nav-kufuu-{mode}.svg": build_nav_chip(theme, "kufuu.ca", 108),
+            f"nav-os-{mode}.svg": build_nav_chip(theme, "brian・os", 118),
+            f"nav-now-{mode}.svg": build_nav_chip(theme, "/now", 84),
+            f"nav-loki-{mode}.svg": build_nav_chip(theme, "lab/loki", 108),
+            f"nav-email-{mode}.svg": build_nav_chip(theme, "brian@kufuu.ca", 160),
         }
 
         for filename, content in plates.items():
