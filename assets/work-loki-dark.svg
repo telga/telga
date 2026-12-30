@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 232" width="432" height="232" role="img" aria-label="LOKI and LOKI XR — multi-agent desktop and spatial workspace">
+  <defs>
+    <pattern id="g16-02-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1a1915" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <style>
+    .serif { font-family: 'Zen Old Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, 'Times New Roman', serif; }
+    .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <!-- Hard offset printed shadow -->
+  <rect x="4" y="4" width="427" height="227" fill="#24221d"/>
+  <!-- Main plate -->
+  <rect x="0.5" y="0.5" width="427" height="227" fill="#0e0e0c" stroke="#f0eee6" stroke-width="1"/>
+
+  <!-- Top metadata bar -->
+  <text x="16" y="23" class="mono" font-size="10" font-weight="700" letter-spacing="1.1" fill="#ee0115">02 <tspan fill="#5e5b53" font-weight="400">/ 04</tspan></text>
+  <text x="410" y="23" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1" fill="#9c988c">R&amp;D · ACTIVE  <tspan fill="#ee0115" font-weight="700">↗</tspan></text>
+  <line x1="1" y1="33" x2="427" y2="33" stroke="#2a2823" stroke-width="1"/>
+
+  <!-- Specimen diagram inset -->
+  <g transform="translate(15, 43)">
+    <rect x="0" y="0" width="397" height="102" fill="#191815" stroke="#2a2823" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="396" height="101" fill="url(#g16-02-dark)"/>
+    <!-- Tiny red crop corners on specimen -->
+    <path d="M4 11 V4 H11 M386 98 H393 V91" fill="none" stroke="#ee0115" stroke-width="1"/>
+    
+    <g font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace">
+      <!-- Left clients -->
+      <rect x="14" y="13" width="76" height="20" fill="#0e0e0c" stroke="#f0eee6" stroke-width="0.9"/>
+      <text x="52" y="26" text-anchor="middle" font-size="7.8" font-weight="700" fill="#f0eee6">VOICE · STT</text>
+
+      <rect x="14" y="41" width="76" height="20" fill="#0e0e0c" stroke="#f0eee6" stroke-width="0.9"/>
+      <text x="52" y="54" text-anchor="middle" font-size="7.8" font-weight="700" fill="#f0eee6">DESK · FOLD</text>
+
+      <rect x="14" y="69" width="76" height="20" fill="#0e0e0c" stroke="#f0eee6" stroke-width="0.9"/>
+      <text x="52" y="82" text-anchor="middle" font-size="7.8" font-weight="700" fill="#f0eee6">XR GLASSES</text>
+
+      <!-- Arrows to LOKI CORE -->
+      <path d="M90 23 H106 V51 H118 M90 51 H118 M90 79 H106 V51" fill="none" stroke="#9c988c" stroke-width="0.9"/>
+
+      <!-- LOKI CORE (accent shadow) -->
+      <rect x="122" y="32" width="92" height="42" fill="#ee0115"/>
+      <rect x="119" y="29" width="92" height="42" fill="#0e0e0c" stroke="#ee0115" stroke-width="1.2"/>
+      <text x="165" y="45" text-anchor="middle" font-size="8.5" font-weight="700" fill="#f0eee6">LOKI CORE</text>
+      <text x="165" y="56" text-anchor="middle" font-size="7.2" fill="#9c988c">router · tool gate</text>
+      <text x="165" y="65" text-anchor="middle" font-size="7" fill="#ee0115">no direct shell</text>
+
+      <!-- Arrow to Sandbox group -->
+      <line x1="211" y1="50" x2="238" y2="50" stroke="#f0eee6" stroke-width="1"/>
+      <polygon points="237,47 242,50 237,53" fill="#f0eee6"/>
+
+      <!-- Dashed BWRAP SANDBOX container -->
+      <rect x="244" y="10" width="139" height="82" fill="none" stroke="#9c988c" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <text x="251" y="23" font-size="6.8" letter-spacing="0.5" fill="#5e5b53">BWRAP SANDBOX · NO KEYS</text>
+
+      <rect x="252" y="30" width="123" height="16" fill="#0e0e0c" stroke="#f0eee6" stroke-width="0.9"/>
+      <text x="259" y="41" font-size="7.4" fill="#f0eee6">WORKER 01 <tspan fill="#5e5b53">· claude</tspan></text>
+
+      <rect x="252" y="50" width="123" height="16" fill="#0e0e0c" stroke="#f0eee6" stroke-width="0.9"/>
+      <text x="259" y="61" font-size="7.4" fill="#f0eee6">WORKER 02 <tspan fill="#5e5b53">· codex</tspan></text>
+
+      <rect x="252" y="70" width="123" height="14" fill="#191815" stroke="#2a2823" stroke-width="0.8"/>
+      <text x="259" y="80" font-size="6.8" fill="#9c988c">git worktree · relay gate</text>
+    </g>
+  </g>
+
+  <!-- Title, summary, spec -->
+  <text x="16" y="172" class="serif" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#f0eee6">LOKI &amp; LOKI XR</text>
+  <text x="16" y="192" class="mono" font-size="10.2" fill="#9c988c">voice-first multi-agent desktop, fold deck &amp; XR HUD.</text>
+  <line x1="16" y1="202" x2="412" y2="202" stroke="#2a2823" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="16" y="216" class="mono" font-size="9" letter-spacing="0.8" fill="#5e5b53">ELECTRON · RUST VULKAN · BWRAP · KOTLIN XR · TLS</text>
+</svg>

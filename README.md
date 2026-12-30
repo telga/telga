@@ -1,10 +1,92 @@
-## Hi there, I'm Brian!
-![](https://media.licdn.com/dms/image/v2/D5616AQFT1LqNuYqdug/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1715952204363?e=1738800000&v=beta&t=T8fFo-WgaUsR8gNS2KOPeHMYSFSx47tMqMLM0JGNfGY)
+<p align="center">
+  <a href="https://briangn.runs-on.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Brian Nguyen — Software engineer in Calgary & Tokyo" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-I'm a developer with nearly a decade of experience navigating the ever-evolving world of computers (software and hardware). I thrive on exploring new ideas, experimenting with solutions, and learning through trial (and plenty of error). For me, every challenge is a chance to discover creative ways to make things work, or to stumble upon the next exciting project.
+<p align="center">
+  <code>
+    <a href="https://briangn.runs-on.dev">portfolio ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://kufuu.ca">kufuu.ca ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://briangn.runs-on.dev/os">brian・os ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://briangn.runs-on.dev/now">/now ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://briangn.runs-on.dev/lab/loki">lab/loki ↗</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:brian@kufuu.ca">brian@kufuu.ca ↗</a>
+  </code>
+</p>
 
-I’m passionate about continuous learning, collaboration, and turning big ideas into reality. Let’s connect and create something great together!
+<br />
 
-Skills: Vue.js/React.js/Node.js/HTML/CSS/Python/Java/JavaScript/WSL/Linux (Arch, Ubuntu)
+<p align="center">
+  <a href="https://kufuu.ca">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-kufuu-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-kufuu-light.svg" />
+      <img alt="01 / Kufuu Consulting — custom software, workflow automation and self-hosted ops" src="./assets/work-kufuu-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://briangn.runs-on.dev/lab/loki">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loki-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loki-light.svg" />
+      <img alt="02 / LOKI & LOKI XR — voice-first multi-agent desktop, fold deck and Android XR HUD" src="./assets/work-loki-light.svg" width="49%" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://briangn.runs-on.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-portfolio-light.svg" />
+      <img alt="03 / Portfolio II & BrianOS — bilingual EN/JA editorial site, 3D desk, /now graph and desktop" src="./assets/work-portfolio-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://kufuu.ca/work/foldkbm">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-fold-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-fold-light.svg" />
+      <img alt="04 / FoldKBM & Client Platforms — rootless Android uinput controller and multi-site Payload CMS" src="./assets/work-fold-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-[portfolio-ii](https://briangn.runs-on.dev)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ledger-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ledger-light.svg" />
+    <img alt="Chronology and technical inventory" src="./assets/ledger-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://briangn.runs-on.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img alt="Brian Nguyen — idk if i shoulda made this" src="./assets/footer-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<details>
+  <summary><code>index / plain-text &amp; direct links</code></summary>
+
+  <br />
+
+  - **Kufuu Consulting** — independent software engineering & workflow automation practice ([kufuu.ca](https://kufuu.ca))
+  - **LOKI & LOKI XR** — multi-agent desktop environment, bubblewrap worker sandboxes, foldable deck & Android XR HUD ([architecture](https://briangn.runs-on.dev/lab/loki))
+  - **Portfolio II & Brian・OS** — bilingual EN/JA editorial site, 3D desk, `/now` constellation, windowed desktop ([briangn.runs-on.dev](https://briangn.runs-on.dev) · [Portfolio I archive](https://telga.github.io/portfolio/))
+  - **FoldKBM & Client Work** — rootless Android `uinput` control surface ([case study](https://kufuu.ca/work/foldkbm)) · multi-location salon CMS ([Milano demo](https://milano-demo.vercel.app)) · [Smile of Compassion](https://smileofcompassion.com)
+  - **Contact** — [brian@kufuu.ca](mailto:brian@kufuu.ca)
+
+</details>
