@@ -277,13 +277,13 @@ def diagram_loki(t: dict[str, str]) -> str:
     <g font-family="{MONO}">
       <!-- Left clients -->
       <rect x="14" y="13" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="26" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">VOICE · STT</text>
+      <text x="52" y="26" text-anchor="middle" font-size="7.6" font-weight="700" fill="{t['fg']}">VOICE · STT</text>
 
       <rect x="14" y="41" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="54" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">DESK · FOLD</text>
+      <text x="52" y="54" text-anchor="middle" font-size="7.6" font-weight="700" fill="{t['fg']}">DESK · G13</text>
 
       <rect x="14" y="69" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="82" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">XR GLASSES</text>
+      <text x="52" y="82" text-anchor="middle" font-size="7.4" font-weight="700" fill="{t['fg']}">FOLD · CAM</text>
 
       <!-- Arrows to LOKI CORE -->
       <path d="M90 23 H106 V51 H118 M90 51 H118 M90 79 H106 V51" fill="none" stroke="{t['muted']}" stroke-width="0.9"/>
@@ -469,7 +469,7 @@ def build_ledger(t: dict[str, str], mode: str) -> str:
   <line x1="454" y1="248" x2="856" y2="248" stroke="{t['border']}" stroke-width="0.9" stroke-dasharray="2 3"/>
   <rect x="454" y="263" width="5.5" height="5.5" fill="{t['accent']}"/>
   <text x="466" y="269" class="mono" font-size="9" letter-spacing="0.8" fill="{t['fg']}">DESK</text>
-  <text x="504" y="269" class="mono" font-size="9" fill="{t['muted']}">15" OLED · HHKB (USB-C mod) · trackball · Arch + Niri</text>
+  <text x="504" y="269" class="mono" font-size="9" fill="{t['muted']}">CRUA 49" + 34" · REALFORCE R2TLA · G13 · Arch + Niri</text>
 </svg>'''
 
 
@@ -529,11 +529,11 @@ def main() -> None:
                 mode,
                 "02",
                 "R&amp;D · ACTIVE",
-                "LOKI &amp; LOKI XR",
-                "voice-first multi-agent desktop, fold deck &amp; XR HUD.",
-                "ELECTRON · RUST VULKAN · BWRAP · KOTLIN XR · TLS",
+                "LOKI Agent Workspace",
+                "voice-first multi-agent desktop, fold deck &amp; gestures.",
+                "ELECTRON · RUST VULKAN · BWRAP · HERMES · TLS",
                 diagram_loki(theme),
-                "LOKI and LOKI XR — multi-agent desktop and spatial workspace",
+                "LOKI — voice-first multi-agent desktop workspace and fold remote deck",
             ),
             f"work-portfolio-{mode}.svg": work_plate_shell(
                 theme,
