@@ -397,8 +397,8 @@ def build_ledger(t: dict[str, str], mode: str) -> str:
     w, h = 880, 296
     timeline = [
         ("2026 — NOW", True, "Kufuu Consulting", "founder · custom software &amp; workflow automation · calgary"),
-        ("2026 — NOW", True, "Hikari Mesh", "software engineer · mobility &amp; internal tooling · tokyo / remote"),
-        ("2026.01–05", False, "Jetset Inc.", "software engineer intern · tokyo / kamakura"),
+        ("2025 — NOW", True, "Hikari Mesh", "software engineer · mobility &amp; internal tooling · tokyo / remote"),
+        ("2025.01–05", False, "Jetset Inc.", "software engineer intern · tokyo / kamakura"),
         ("2019 — NOW", True, "Smile of Compassion", "full-stack developer · non-profit platform · calgary"),
         ("2021 — 2027", False, "Mount Royal University", "b. computer information systems · dean's honor roll"),
     ]
