@@ -277,13 +277,13 @@ def diagram_loki(t: dict[str, str]) -> str:
     <g font-family="{MONO}">
       <!-- Left clients -->
       <rect x="14" y="13" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="26" text-anchor="middle" font-size="7.6" font-weight="700" fill="{t['fg']}">VOICE · STT</text>
+      <text x="52" y="26" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">VOICE · STT</text>
 
       <rect x="14" y="41" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="54" text-anchor="middle" font-size="7.6" font-weight="700" fill="{t['fg']}">DESK · G13</text>
+      <text x="52" y="54" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">DESK · FOLD</text>
 
       <rect x="14" y="69" width="76" height="20" fill="{t['bg']}" stroke="{t['fg']}" stroke-width="0.9"/>
-      <text x="52" y="82" text-anchor="middle" font-size="7.4" font-weight="700" fill="{t['fg']}">FOLD · CAM</text>
+      <text x="52" y="82" text-anchor="middle" font-size="7.8" font-weight="700" fill="{t['fg']}">XR GLASSES</text>
 
       <!-- Arrows to LOKI CORE -->
       <path d="M90 23 H106 V51 H118 M90 51 H118 M90 79 H106 V51" fill="none" stroke="{t['muted']}" stroke-width="0.9"/>
@@ -529,11 +529,11 @@ def main() -> None:
                 mode,
                 "02",
                 "R&amp;D · ACTIVE",
-                "LOKI Agent Workspace",
-                "voice-first multi-agent desktop, fold deck &amp; gestures.",
-                "ELECTRON · RUST VULKAN · BWRAP · HERMES · TLS",
+                "LOKI &amp; LOKI XR",
+                "voice-first multi-agent desktop, fold deck &amp; XR HUD.",
+                "ELECTRON · RUST VULKAN · BWRAP · KOTLIN XR · TLS",
                 diagram_loki(theme),
-                "LOKI — voice-first multi-agent desktop workspace and fold remote deck",
+                "LOKI and LOKI XR — multi-agent desktop and spatial workspace",
             ),
             f"work-portfolio-{mode}.svg": work_plate_shell(
                 theme,
