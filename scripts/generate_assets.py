@@ -542,7 +542,7 @@ def main() -> None:
                 "LIVE · ED. II",
                 "Portfolio II &amp; Brian・OS",
                 "bilingual EN/JA site, 3D desk, /now graph &amp; desktop.",
-                "ASTRO · REACT · THREE.JS · NEON · briangn.runs-on.dev",
+                "ASTRO · REACT · THREE.JS · NEON · brianguyen.ca",
                 diagram_portfolio(theme),
                 "Portfolio II and BrianOS - personal website and windowed desktop",
             ),
