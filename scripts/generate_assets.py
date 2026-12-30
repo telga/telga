@@ -67,7 +67,7 @@ def reg_cross(cx: float, cy: float, r: float, color: str) -> str:
 def build_hero(t: dict[str, str], mode: str) -> str:
     w, h = 880, 292
     # Drafting constellation inside the right specimen window
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Brian Nguyen — Software engineer in Calgary and Tokyo">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Brian Nguyen - Software engineer in Calgary and Tokyo">
   <defs>
     <pattern id="grid24-{mode}" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="{t['grid']}" stroke-width="1"/>
@@ -113,7 +113,7 @@ def build_hero(t: dict[str, str], mode: str) -> str:
   <!-- Editorial intro & concise bio -->
   <text x="28" y="165" class="serif" font-size="17" font-weight="500" fill="{t['fg']}">building (and occasionally designing) kinda cool things.</text>
   <text x="28" y="193" class="mono" font-size="11" fill="{t['muted']}"><tspan fill="{t['accent']}">›</tspan> founder @ kufuu consulting  <tspan fill="{t['faint']}">·</tspan>  swe @ hikari mesh  <tspan fill="{t['faint']}">·</tspan>  mru cis</text>
-  <text x="28" y="213" class="mono" font-size="10.5" fill="{t['faint']}">nearly a decade of poking at software &amp; hardware — by trial and plenty of error.</text>
+  <text x="28" y="213" class="mono" font-size="10.5" fill="{t['faint']}">nearly a decade of poking at software &amp; hardware - by trial and plenty of error.</text>
 
   <!-- Right-side specimen object: BrianOS / Now constellation plate with hard offset shadow -->
   <g transform="translate(612, 50)">
@@ -324,7 +324,7 @@ def diagram_portfolio(t: dict[str, str]) -> str:
       <rect x="18" y="14" width="174" height="15" fill="{t['fg']}"/>
       <circle cx="26" cy="21.5" r="2" fill="{t['accent']}"/>
       <circle cx="33" cy="21.5" r="2" fill="{t['muted']}"/>
-      <text x="185" y="24.5" text-anchor="end" font-size="7.2" fill="{t['bg']}">terminal — brian・os</text>
+      <text x="185" y="24.5" text-anchor="end" font-size="7.2" fill="{t['bg']}">terminal - brian・os</text>
       <text x="26" y="42" font-size="7.6" fill="{t['accent']}">$</text>
       <text x="35" y="42" font-size="7.6" fill="{t['fg']}">neofetch --ed=ii</text>
       <text x="26" y="55" font-size="7.2" fill="{t['muted']}">pages   /work /now /os</text>
@@ -396,11 +396,11 @@ def diagram_fold_client(t: dict[str, str]) -> str:
 def build_ledger(t: dict[str, str], mode: str) -> str:
     w, h = 880, 296
     timeline = [
-        ("2026 — NOW", True, "Kufuu Consulting", "founder · custom software &amp; workflow automation · calgary"),
-        ("2025 — NOW", True, "Hikari Mesh", "software engineer · mobility &amp; internal tooling · tokyo / remote"),
+        ("2026 - NOW", True, "Kufuu Consulting", "founder · custom software &amp; workflow automation · calgary"),
+        ("2025 - NOW", True, "Hikari Mesh", "software engineer · mobility &amp; internal tooling · tokyo / remote"),
         ("2025.01–05", False, "Jetset Inc.", "software engineer intern · tokyo / kamakura"),
-        ("2019 — NOW", True, "Smile of Compassion", "full-stack developer · non-profit platform · calgary"),
-        ("2021 — 2027", False, "Mount Royal University", "b. computer information systems · dean's honor roll"),
+        ("2019 - NOW", True, "Smile of Compassion", "full-stack developer · non-profit platform · calgary"),
+        ("2021 - 2027", False, "Mount Royal University", "b. computer information systems · dean's honor roll"),
     ]
     inventory = [
         ("01", "WEB &amp; INTERFACE", "TypeScript · React · Next.js · React Router · Astro · Vue · Three.js"),
@@ -522,7 +522,7 @@ def main() -> None:
                 "custom software, workflow automation &amp; self-hosted ops.",
                 "REACT ROUTER 8 · FASTAPI · TYPST · DOCUMENSO · MCP",
                 diagram_kufuu(theme),
-                "Kufuu Consulting — custom software and workflow automation practice",
+                "Kufuu Consulting - custom software and workflow automation practice",
             ),
             f"work-loki-{mode}.svg": work_plate_shell(
                 theme,
@@ -533,7 +533,7 @@ def main() -> None:
                 "voice-first multi-agent desktop, fold deck &amp; XR HUD.",
                 "ELECTRON · RUST VULKAN · BWRAP · KOTLIN XR · TLS",
                 diagram_loki(theme),
-                "LOKI and LOKI XR — multi-agent desktop and spatial workspace",
+                "LOKI and LOKI XR - multi-agent desktop and spatial workspace",
             ),
             f"work-portfolio-{mode}.svg": work_plate_shell(
                 theme,
@@ -544,7 +544,7 @@ def main() -> None:
                 "bilingual EN/JA site, 3D desk, /now graph &amp; desktop.",
                 "ASTRO · REACT · THREE.JS · NEON · briangn.runs-on.dev",
                 diagram_portfolio(theme),
-                "Portfolio II and BrianOS — personal website and windowed desktop",
+                "Portfolio II and BrianOS - personal website and windowed desktop",
             ),
             f"work-fold-{mode}.svg": work_plate_shell(
                 theme,
