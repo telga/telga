@@ -38,7 +38,7 @@
   - **Kufuu Consulting** — independent software engineering & workflow automation practice ([kufuu.ca](https://kufuu.ca))
   - **LOKI & LOKI XR** — multi-agent desktop environment, bubblewrap worker sandboxes, foldable deck & Android XR HUD ([architecture](https://briangn.runs-on.dev/lab/loki))
   - **Portfolio II & Brian・OS** — bilingual EN/JA editorial site, 3D desk, `/now` constellation, windowed desktop ([briangn.runs-on.dev](https://briangn.runs-on.dev) · [Portfolio I archive](https://telga.github.io/portfolio/))
-  - **FoldKBM & Client Work** — rootless Android `uinput` control surface ([case study](https://kufuu.ca/work/foldkbm)) · multi-location salon CMS ([Milano demo](https://milano-demo.vercel.app)) · [Smile of Compassion](https://smileofcompassion.com)
+  - **FoldKBM & Client Work** — rootless Android `uinput` control surface ([case study](https://kufuu.ca/work/foldkbm)) · multi-location salon CMS ([case study](https://kufuu.ca/work/multi-location-salon-web-platform)) · [Smile of Compassion](https://smileofcompassion.com)
   - **Contact** — [brian@kufuu.ca](mailto:brian@kufuu.ca)
 
 </details>
